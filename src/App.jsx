@@ -1,22 +1,20 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+import { HashRouter, Routes, Route } from "react-router-dom";
 import Welcome from "./pages/Welcome";
-import Signup from "./pages/Signup";
-import Login from "./pages/Login";
-import Account from "./pages/Account";
-
+import Signup from "./pages/signup";
+import Login from "./pages/login";
+import Account from "./pages/account";
 import "./App.css";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Welcome />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/login" element={<Login />} />
         <Route path="/account" element={<Account />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
